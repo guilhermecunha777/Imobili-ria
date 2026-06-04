@@ -1,0 +1,308 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+:root{
+    --primary:#1e40af;
+    --secondary:#3b82f6;
+    --dark:#1e293b;
+    --light:#f8fafc;
+}
+
+body{
+    background:#fff;
+    color:#333;
+}
+
+/* HERO */
+
+.hero{
+    background:
+    linear-gradient(
+        rgba(30,64,175,.9),
+        rgba(30,64,175,.7)
+    ),
+    url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1920');
+
+    background-size:cover;
+    background-position:center;
+
+    min-height:80vh;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:3.5rem;
+    font-weight:900;
+    margin-bottom:1rem;
+}
+
+.hero p{
+    font-size:1.3rem;
+    margin-bottom:2rem;
+}
+
+/* BUSCA */
+
+.search-box{
+    background:white;
+
+    padding:1.5rem;
+
+    border-radius:15px;
+
+    display:flex;
+    gap:1rem;
+    flex-wrap:wrap;
+    justify-content:center;
+
+    max-width:900px;
+}
+
+.search-box select,
+.search-box input{
+    padding:15px;
+
+    border:1px solid #ddd;
+    border-radius:10px;
+
+    min-width:180px;
+}
+
+.search-btn{
+    background:var(--primary);
+    color:white;
+
+    padding:15px 40px;
+
+    border:none;
+    border-radius:10px;
+
+    cursor:pointer;
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+.search-btn:hover{
+    background:var(--dark);
+}
+
+/* IMÓVEIS */
+
+.properties{
+    padding:5rem 2rem;
+    background:var(--light);
+}
+
+.section-title{
+    text-align:center;
+}
+
+.section-title h2{
+    font-size:2.5rem;
+    color:var(--dark);
+}
+
+.properties-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:2rem;
+
+    max-width:1300px;
+    margin:3rem auto 0;
+}
+
+.property-card{
+    background:white;
+
+    border-radius:15px;
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+
+    transition:.3s;
+}
+
+.property-card:hover{
+    transform:translateY(-10px);
+}
+
+.property-img{
+    height:220px;
+
+    background:#ddd;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    position:relative;
+
+    font-size:4rem;
+}
+
+.property-tag{
+    position:absolute;
+    top:15px;
+    left:15px;
+
+    background:var(--primary);
+    color:white;
+
+    padding:5px 15px;
+    border-radius:20px;
+
+    font-size:.8rem;
+    font-weight:bold;
+}
+
+.property-info{
+    padding:1.5rem;
+}
+
+.property-info h3{
+    color:var(--dark);
+    margin-bottom:.5rem;
+}
+
+.price{
+    color:var(--primary);
+
+    font-size:1.5rem;
+    font-weight:900;
+
+    margin:1rem 0;
+}
+
+.property-details{
+    display:flex;
+    gap:1.5rem;
+
+    padding-top:1rem;
+    border-top:1px solid #eee;
+
+    color:#666;
+}
+
+.property-details span::before{
+    content:"🛏 ";
+}
+
+.property-details span:last-child::before{
+    content:"🚿 ";
+}
+
+/* SERVIÇOS */
+
+.services{
+    padding:5rem 2rem;
+    text-align:center;
+}
+
+.services h2{
+    font-size:2.5rem;
+    color:var(--dark);
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:2rem;
+
+    max-width:1100px;
+    margin:3rem auto 0;
+}
+
+.service-card{
+    background:var(--light);
+
+    padding:2rem;
+    border-radius:15px;
+}
+
+.service-icon{
+    font-size:3rem;
+    margin-bottom:1rem;
+}
+
+/* CTA */
+
+.cta-section{
+    background:var(--primary);
+
+    color:white;
+    text-align:center;
+
+    padding:5rem 2rem;
+}
+
+.cta-section h2{
+    font-size:2.5rem;
+}
+
+.cta-section p{
+    margin:1rem 0 2rem;
+}
+
+.cta-btn{
+    background:white;
+    color:var(--primary);
+
+    text-decoration:none;
+
+    padding:18px 45px;
+
+    border-radius:50px;
+
+    display:inline-block;
+
+    font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+    background:var(--dark);
+
+    color:#888;
+
+    text-align:center;
+
+    padding:3rem 2rem;
+}
+
+.footer-logo{
+    color:white;
+    font-size:1.2rem;
+    margin-bottom:1rem;
+}
+
+.copyright{
+    margin-top:1rem;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    .search-box{
+        flex-direction:column;
+    }
+
+}
